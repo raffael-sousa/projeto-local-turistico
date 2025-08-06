@@ -9,7 +9,7 @@ body{
   font-family: "Open Sans", sans-serif;
 }
 
-headline {
+.headline {
   color: #E1624F;
   font-size: 16px;
   font-weight: bold;
@@ -23,7 +23,7 @@ h1 {
   margin-top: 8px;
 }
 
-subtitle {
+.subtitle {
   font-size: 16px;
   font-style: italic;
   color: #333333;
