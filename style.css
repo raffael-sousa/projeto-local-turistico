@@ -28,7 +28,6 @@ subtitle {
   font-style: italic;
   color: #333333;
   text-align: center;
-  margin-bottom: 104px;
 }
 
 h2 {
@@ -66,6 +65,19 @@ img {
 section {
   text-align: center;
   margin-top: 24px;
-  margin-bottom: 104px;
+  margin-bottom: 64px;
   width: 1100px;
+}
+
+div {
+  border-top: 1px #D9D9D9ed solid;
+  text-align: center;
+  color: #333333;
+}
+
+footer {
+  text-align: center;
+  color: #333333;
+  font-family: "Alice", serif;
+  vertical-align: middle;
 }
